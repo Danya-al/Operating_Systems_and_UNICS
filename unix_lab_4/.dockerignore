@@ -1,0 +1,7 @@
+.git
+.idea
+.env
+target
+demo-output
+*.wav
+*.flac
